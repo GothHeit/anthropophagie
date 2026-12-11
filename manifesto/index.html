@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Manifesto · Anthropophagie</title>
-  <meta name="description" content="We are the byproduct of what we consume, the amalgamation of our influences, everything we digest.">
+  <meta name="description" content="No human is born, but rather carved, for we are both the marble and the sculptor.">
   <meta name="theme-color" content="#0a0a0a">
 
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Maison Anthropophagie">
   <meta property="og:title" content="Manifesto · Anthropophagie">
-  <meta property="og:description" content="We are the byproduct of what we consume, the amalgamation of our influences, everything we digest.">
+  <meta property="og:description" content="No human is born, but rather carved, for we are both the marble and the sculptor.">
   <meta property="og:url" content="https://anthropophagie.com/manifesto/">
   <meta property="og:image" content="https://anthropophagie.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -24,22 +24,69 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="/fonts/cormorant-garamond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     body {
-      padding: 8rem 4rem 4rem;
+      display: flex;
+      justify-content: center;
+      padding: 9rem 1.5rem 6rem;
     }
 
-    h1 {
-      letter-spacing: 0.2em;
+    .manifesto {
+      max-width: 34rem;
+      text-align: center;
     }
 
-    p {
-      line-height: 2;
-      text-align: left;
+    .manifesto h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: 2.25rem;
+      letter-spacing: 0;
+      margin: 0 0 1rem;
     }
 
-    @media (max-width: 600px) {
-      body { padding: 6rem 1.5rem 3rem; }
+    .epigraph {
+      font-style: italic;
+      opacity: 0.5;
+      font-size: 0.85rem;
+      margin: 0 0 5rem;
+    }
+
+    .manifesto ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .manifesto li {
+      margin: 0 0 3.5rem;
+    }
+
+    .numeral {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      opacity: 0.4;
+      margin-bottom: 1rem;
+    }
+
+    .manifesto li p {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      opacity: 0.8;
+      margin: 0;
+    }
+
+    .close {
+      margin-top: 5rem;
+    }
+
+    .close img {
+      width: 28px;
+      height: auto;
+      opacity: 0.6;
     }
   </style>
 </head>
@@ -50,14 +97,32 @@
     <a class="mark" href="/" aria-label="Anthropophagie, home"><img src="/mark.png" alt=""></a>
     <a href="/archive/">Archive</a>
   </nav>
-  <main class="container">
+  <main class="manifesto">
     <h1>MANIFESTO</h1>
-    <p>
-      We are the byproduct of what we consume, the amalgamation of our influences, everything we digest.<br>
-      In a globalized world, our origins are irrelevant in the face of our experiences.<br>
-      For we begin as nothing, and carve ourselves into shape.<br>
-      Anthropophagie does not seek to be easily defined.
-    </p>
+    <p class="epigraph">kosmopolites</p>
+    <ol>
+      <li>
+        <span class="numeral">I</span>
+        <p>No human is born, but rather carved, for we are both the marble and the sculptor.</p>
+      </li>
+      <li>
+        <span class="numeral">II</span>
+        <p>Origin is an accident; experience is the substance.</p>
+      </li>
+      <li>
+        <span class="numeral">III</span>
+        <p>I&rsquo;m a part of the world, and the world&rsquo;s a part of me. For one is all, and all is one.</p>
+      </li>
+      <li>
+        <span class="numeral">IV</span>
+        <p>What we want to become, we devour. What we leave behind, we burn. The pure stagnate. Corruption is the only growth.</p>
+      </li>
+      <li>
+        <span class="numeral">V</span>
+        <p><span lang="fr">Je te dévore.</span></p>
+      </li>
+    </ol>
+    <div class="close"><img src="/mark.png" alt=""></div>
   </main>
 </body>
 </html>
