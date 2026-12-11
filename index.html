@@ -1,74 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Anthropophagie</title>
-        <link rel="icon" type="image/png" href="favicon.png">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropophagie</title>
+  <meta name="description" content="Maison Anthropophagie. To consume is to change yourself.">
+  <meta name="theme-color" content="#0a0a0a">
 
-  <style>
-    body {
-      margin: 0;
-      background: #0a0a0a;
-      color: #eaeaea;
-      font-family: serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      text-align: center;
-      letter-spacing: 0.1em;
-    }
-    nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    display: flex;
-    justify-content: center;
-    padding: 1.5rem 0;
-    }
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-    nav a {
-      color: #eaeaea;
-      text-decoration: none;
-      font-size: 0.75rem;
-      letter-spacing: 0.2em;
-      opacity: 0.6;
-      width: 150px;
-      text-align: center;
-    }
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maison Anthropophagie">
+  <meta property="og:title" content="Anthropophagie">
+  <meta property="og:description" content="Maison Anthropophagie. To consume is to change yourself.">
+  <meta property="og:url" content="https://anthropophagie.com/">
+  <meta property="og:image" content="https://anthropophagie.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-    nav a:hover {
-      opacity: 1;
-    }
-    .container {
-      max-width: 600px;
-    }
-
-    h1 {
-      font-size: 2rem;
-      font-weight: normal;
-      margin-bottom: 2rem;
-    }
-
-    p {
-      font-size: 0.9rem;
-      opacity: 0.7;
-    }
-  </style>
+  <link rel="preload" href="/fonts/cormorant-garamond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
 </head>
 
-<body>
+<body class="centered">
   <nav>
-    <a href="/manifesto">Manifesto</a>
-    <a href="/archive">Archive</a>
+    <a href="/manifesto/">Manifesto</a>
+    <a class="mark" href="/" aria-label="Anthropophagie, home"><img src="/mark.png" alt=""></a>
+    <a href="/archive/">Archive</a>
   </nav>
-  <div class="container">
-    <h1>ANTHROPOPHAGIE</h1>
+  <main class="container">
+    <h1 class="wordmark">ANTHROPOPHAGIE</h1>
     <p>
       To consume is to change yourself.<br>
       For we begin as nothing, and carve ourselves into shape.
     </p>
-  </div>
+  </main>
 </body>
 </html>
